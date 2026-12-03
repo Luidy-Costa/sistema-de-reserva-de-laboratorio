@@ -15,3 +15,15 @@ Para facilitar a revisão, use uma branch por tarefa e mantenha cada commit foca
 | Pull request para a `main` | Descreva o que mudou, como testar e o que ficou pendente. Use `Refs #7` para vincular a tarefa. |
 
 Em tarefas compartilhadas, combine a divisão dos arquivos com os demais responsáveis antes de começar.
+
+## Desenvolvimento local
+
+Use Node.js 22 ou superior e npm. Na raiz do projeto, execute `npm ci` e depois `npm run dev`. Abra [localhost:3000](http://localhost:3000). A página inicial exibe o nome do projeto e o campus. Esta etapa dispensa banco de dados e variáveis de ambiente.
+
+| Comando | Resultado esperado |
+| --- | --- |
+| `npm run typecheck` | Verifica os tipos em TypeScript sem gerar JavaScript. |
+| `npm run build` | Compila a aplicação para produção. |
+| `npm start` | Inicia a versão compilada após o build. |
+
+O Next.js usa o App Router em `app/`. Os estilos do Tailwind CSS estão em `app/globals.css`. Os componentes Button, Input e Table do [shadcn/ui](https://github.com/shadcn-ui/ui) ficam em `components/ui/`, com a licença original. A função `cn` em `lib/utils.ts` combina classes do Tailwind.
